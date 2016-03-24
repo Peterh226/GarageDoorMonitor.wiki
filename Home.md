@@ -1,3 +1,3 @@
 Welcome to the GarageDoorMonitor wiki!
 
-The original architecture was designed like this:
+Please see [my Tech Blog ](www.heath-solutions.com) for the details of the ideas behind this project.
